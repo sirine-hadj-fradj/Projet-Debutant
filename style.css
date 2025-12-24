@@ -1,0 +1,281 @@
+/* Style global */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+    background-color: #f9f9f9;
+    color: #333; }
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px; }
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #6b8e23;
+    padding: 1rem 2rem;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem; }
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold; }
+nav ul li a:hover {
+    text-decoration: underline;
+}
+/* Section Hero */
+.hero {
+    text-align: center;
+    padding: 5rem 1rem;
+    background: url('hero-bg.jpg') no-repeat center center/cover;
+    color: white;
+    position: relative;}
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: black;   }
+.hero p {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    color: black;   }
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);   }
+/* Section About */
+.about {
+    padding: 4rem 2rem;
+    background: #fff;
+    text-align: center;  }
+.about h3 {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    color: #6b8e23;  }
+.about p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;   }
+/* Section Menu */
+.menu {
+    padding: 4rem 2rem;
+    background: #fff; }
+.menu h3 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #6b8e23; }
+.menu-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    border: 2px solid #6b8e23;
+    max-width: 800px;
+    margin: 0 auto; }
+.menu-card h5 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: #333; }
+.menu-card .price-list {
+    font-size: 1.1rem;
+    color: #6b8e23;
+    margin: 0;  }
+.menu-card .price-list span {
+    display: inline-block;
+    width: 80%;
+    text-align: left;   }
+.menu-card .price-list .price {
+    display: inline-block;
+    width: 20%;
+    text-align: right;
+    font-weight: bold;  }
+.menu-card .price-list .separator {
+    display: inline-block;
+    width: 100%;
+    border-bottom: 1px dashed #6b8e23;
+    margin: 10px 0;  }
+.slider img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);  }
+/* Slick Carousel - Fixes for the last two sliders */
+.slider {
+display: block;
+width: 80%;  /* Full width to ensure it's responsive */
+margin: 20px auto;
+padding: 0 5px;
+margin-top: 0; /* Éliminer l'espace inutile au-dessus */ }
+h1 {
+text-align: center; /* Centrer horizontalement */
+margin-top: 1.8rem; /* Ajouter de l'espace au-dessus */
+margin-bottom: 0.5rem; /* Réduire l'espace sous le titre */
+font-size: 1.8rem; /* Taille adaptée pour une bonne lisibilité */
+font-weight: bold; /* Rendre le titre plus marqué */
+color: #5a5c4d; /* Harmoniser avec les couleurs du thème */
+}
+/* Footer */
+footer {
+    text-align: center;
+            background: #6b8e23;
+            color: white;
+            padding: 1.5rem 0;
+            margin-top: 3rem; }
+
+            .social-icons {
+                display: flex; /* Aligne les icônes sur une seule ligne */
+                justify-content: center; /* Centre les icônes horizontalement */
+                gap: 30px; /* Espace entre les icônes */
+                margin-top: 15px; /* Ajoute un espace au-dessus des icônes */
+            }
+            
+            .social-icons a {
+                font-size: 40px; /* Taille des icônes */
+                color: #333; /* Couleur des icônes */
+                text-decoration: none; /* Supprime le soulignement */
+                transition: transform 0.3s ease, color 0.3s ease; /* Animation sur le survol */
+            }
+            
+            .social-icons a:hover {
+                color: #007bff; /* Change la couleur des icônes au survol */
+                transform: scale(1.2); /* Agrandit légèrement l'icône au survol */
+            }
+             
+            /* Conteneur principal */
+form {
+    background-color: #ffffff; /* Couleur de fond blanche */
+    padding: 30px; /* Espacement intérieur */
+    border-radius: 15px; /* Coins arrondis */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Ombre pour un effet de profondeur */
+    max-width: 500px; /* Largeur maximale */
+    margin: 50px auto; /* Centre le formulaire horizontalement */
+    border: 2px solid #6b8e23; /* Bordure verte olive */
+    position: relative; /* Nécessaire si des éléments doivent être positionnés à l'intérieur */
+    overflow: hidden; /* Supprime les débordements si nécessaire */
+}
+
+/* Titre */
+form h2 {
+    text-align: center; /* Centre le texte */
+    color: #6b8e23; /* Vert olive */
+    margin-bottom: 20px; /* Espacement sous le titre */
+    font-size: 1.8rem; /* Taille du texte */
+    font-weight: bold; /* Texte en gras */
+    letter-spacing: 1px; /* Espacement entre les lettres */
+}
+
+/* Champs du formulaire */
+form label {
+    font-size: 1rem; /* Taille normale */
+    font-weight: bold; /* Texte en gras */
+    color: #333; /* Gris foncé */
+    display: block; /* Affiche chaque label sur une ligne distincte */
+    margin-bottom: 8px; /* Espacement entre le label et le champ */
+}
+
+form input[type="date"],
+form input[type="time"],
+form input[type="number"],
+form input[type="submit"] {
+    width: calc(100% - 20px); /* Largeur complète moins l'espacement */
+    padding: 10px; /* Espacement intérieur */
+    margin-bottom: 20px; /* Espacement entre les champs */
+    border: 1px solid #d4e2d4; /* Bordure légère */
+    border-radius: 5px; /* Coins légèrement arrondis */
+    font-size: 1rem; /* Taille du texte */
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1); /* Ombre intérieure subtile */
+}
+
+/* Bouton de soumission */
+form input[type="submit"] {
+    background-color: #6b8e23; /* Vert olive */
+    color: #ffffff; /* Texte blanc */
+    border: none; /* Supprime les bordures */
+    cursor: pointer; /* Curseur en main */
+    transition: background-color 0.3s ease-in-out, transform 0.2s; /* Animations */
+    font-size: 1rem; /* Taille du texte */
+    font-weight: bold; /* Texte en gras */
+}
+
+form input[type="submit"]:hover {
+    background-color: #85bb65; /* Vert plus clair */
+    transform: scale(1.05); /* Agrandit légèrement */
+}
+
+/* Améliorations générales */
+form input:focus {
+    outline: none; /* Supprime la bordure par défaut */
+    border-color: #6b8e23; /* Bordure verte en focus */
+    box-shadow: 0 0 5px rgba(107, 142, 35, 0.5); /* Lumière verte subtile */
+}
+
+form input[type="date"]:hover,
+form input[type="time"]:hover,
+form input[type="number"]:hover {
+    background-color: #f5f5f5; /* Change la couleur de fond au survol */
+}
+
+/* Message d'instructions ou description sous un champ */
+form .hint {
+    font-size: 0.9rem; /* Texte plus petit */
+    color: #666; /* Gris doux */
+    margin-bottom: 10px; /* Espacement */
+}
+
+/* Style général */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f7f7f7, #e6e6e6);
+    color: #333;
+    text-align: center;
+}
+
+/* Section Horaires */
+#horaires {
+    padding: 40px 20px;
+}
+
+#horaires h1 {
+    font-size: 2em;
+    color: #3c763d;
+    margin-bottom: 20px;
+}
+
+/* Conteneur des images */
+.images-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Espace entre les images */
+}
+
+/* Style des images */
+.styled-image {
+    width: 300px;
+    height: auto; /* Conserve les proportions */
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.styled-image:hover {
+    transform: scale(1.05); /* Agrandissement léger */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}

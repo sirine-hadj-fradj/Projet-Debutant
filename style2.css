@@ -1,0 +1,216 @@
+
+#form-section {
+    position: relative;
+    background-image: url("images/reservation.jpg"); /* Remplacez "your-image.jpg" par le chemin de votre image */
+    background-size: cover; /* Ajuste l'image pour couvrir toute la section */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Empêche la répétition de l'image */
+    padding: 50px 20px; /* Ajoute des marges internes pour espacer le contenu */
+    color: #fff; /* Rend le texte blanc pour un meilleur contraste */
+}
+
+#form-section form {
+    background-color: rgba(0, 0, 0, 0.6); /* Ajoute un fond semi-transparent derrière le formulaire */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Conteneur principal */
+#form-section form {
+    background-color: rgba(255, 255, 255, 0.8); /* Fond blanc avec 80% d'opacité (transparence de 20%) */
+    padding: 30px; /* Espacement intérieur */
+    border-radius: 15px; /* Coins arrondis */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Ombre pour un effet de profondeur */
+    max-width: 500px; /* Largeur maximale */
+    margin: 0 auto; /* Centrage du formulaire */
+    border: 2px solid #6b8e23; /* Bordure verte olive */
+}
+
+/* Titre */
+ h2 {
+    text-align: center; /* Centre le texte */
+    color: #6b8e23; /* Vert olive */
+    margin-bottom: 20px; /* Espacement sous le titre */
+    font-size: 1.8rem; /* Taille du texte */
+    font-weight: bold; /* Texte en gras */
+    letter-spacing: 1px; /* Espacement entre les lettres */
+}
+
+/* Champs du formulaire */
+form label {
+    font-size: 1rem; /* Taille normale */
+    font-weight: bold; /* Texte en gras */
+    color: #333; /* Gris foncé */
+    display: block; /* Affiche chaque label sur une ligne distincte */
+    margin-bottom: 8px; /* Espacement entre le label et le champ */
+}
+
+form input[type="date"],
+form input[type="time"],
+form input[type="number"],
+form input[type="submit"] {
+    width: calc(100% - 20px); /* Largeur complète moins l'espacement */
+    padding: 10px; /* Espacement intérieur */
+    margin-bottom: 20px; /* Espacement entre les champs */
+    border: 1px solid #d4e2d4; /* Bordure légère */
+    border-radius: 5px; /* Coins légèrement arrondis */
+    font-size: 1rem; /* Taille du texte */
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1); /* Ombre intérieure subtile */
+}
+
+/* Bouton de soumission */
+form input[type="submit"] {
+    background-color: #6b8e23; /* Vert olive */
+    color: #ffffff; /* Texte blanc */
+    border: none; /* Supprime les bordures */
+    cursor: pointer; /* Curseur en main */
+    transition: background-color 0.3s ease-in-out, transform 0.2s; /* Animations */
+    font-size: 1rem; /* Taille du texte */
+    font-weight: bold; /* Texte en gras */
+}
+
+form input[type="submit"]:hover {
+    background-color: #85bb65; /* Vert plus clair */
+    transform: scale(1.05); /* Agrandit légèrement */
+}
+
+/* Améliorations générales */
+form input:focus {
+    outline: none; /* Supprime la bordure par défaut */
+    border-color: #6b8e23; /* Bordure verte en focus */
+    box-shadow: 0 0 5px rgba(107, 142, 35, 0.5); /* Lumière verte subtile */
+}
+
+form input[type="date"]:hover,
+form input[type="time"]:hover,
+form input[type="number"]:hover {
+    background-color: #f5f5f5; /* Change la couleur de fond au survol */
+}
+
+/* Message d'instructions ou description sous un champ */
+form .hint {
+    font-size: 0.9rem; /* Texte plus petit */
+    color: #666; /* Gris doux */
+    margin-bottom: 10px; /* Espacement */
+}
+/* formulaire 2*/
+
+/* Style global */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Titre principal */
+h2 {
+    text-align: center;
+    margin-top: 50px;
+    color: #6b8e23;
+}
+
+/* Messages d'erreur */
+.error {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Conteneur du formulaire */
+form {
+    background-color: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: 50px auto;
+    border: 2px solid #6b8e23;
+}
+
+/* Titre de formulaire de confirmation */
+h3 {
+    color: #6b8e23;
+    text-align: center;
+}
+
+/* Style des labels */
+form label {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Style des champs du formulaire */
+form input[type="date"],
+form input[type="time"],
+form input[type="number"],
+form input[type="text"],
+form input[type="email"],
+form input[type="submit"] {
+    width: calc(100% - 10px);
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #d4e2d4;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Bouton de soumission */
+form input[type="submit"] {
+    background-color: #6b8e23; /* Vert olive */
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: #85bb65; /* Vert plus clair */
+}
+
+.hidden {
+    display: none;
+}
+
+#dynamic-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    background-color: rgba(226, 222, 142, 0.8);
+    color: rgb(165, 89, 89);
+    font-size: 60px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    animation: fadeInOut 3s ease-in-out;
+    z-index: 1000;
+}
+
+@keyframes fadeInOut {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+    10% {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+    90% {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+}
+

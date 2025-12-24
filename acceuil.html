@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez Green Café, un café écoresponsable avec une ambiance chaleureuse et des produits bio.">
+    <title>Green Café - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png.jpg" alt="Logo Green Café" style="height: 60px;">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about"> à propos </a></li>
+                <li><a href="evenement.html"> Evénément</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservation.html">Réserver</a></li>
+                <li><a href="#horaires">Horaire</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Hero -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <h2>Bienvenue chez Green Café</h2>
+                <p>Green Café Resto vous accueille dans une ambiance chaleureuse avec des saveurs authentiques</p>
+            </div>
+        </section>
+
+        <!-- Section About -->
+        <section id="about" class="about">
+            <div class="container">
+                <h3>Notre Engagement</h3>
+                <p>Chez Green Café, nous valorisons le respect de l'environnement à travers des produits bio et une ambiance conviviale. Venez partager un moment unique !</p>
+                <div class="slider">
+                    <img src="images/inter.jpg" alt="Vue intérieure chaleureuse">
+                    <img src="images/inter2.jpg" alt="Décoration moderne">
+                    <img src="images/inter3.jpg" alt="Ambiance relaxante">
+                    <img src="images/inter8.jpg" alt="Ambiance relaxante">
+                    <img src="images/inter9.jpg" alt="Ambiance relaxante">
+                    <img src="images/inter5.jpg" alt="Ambiance relaxante">
+                    <img src="images/inter6.jpg" alt="Ambiance relaxante">
+                    <img src="images/inter5.jpg" alt="Ambiance relaxante">
+                    <img src="images/inter4.jpg" alt="Ambiance relaxante">
+                </div>
+            </div>
+        </section>
+
+        <section id="horaires">
+            <h1>Horaires du Green Café</h1>
+            <div class="images-container">
+                <img src="images/horaire.jpg" alt="Horaires Matin" class="styled-image">
+                <img src="images/horaire rama.jpg" alt="Horaires Soir" class="styled-image">
+            </div>
+        </section>
+        
+    </main>
+    <audio autoplay loop controls>
+        <source src="audio/Sound Effect HD.m4a" type="audio/mp4">
+        Votre navigateur ne prend pas en charge la balise audio.
+    </audio>
+    <footer id="contact">
+        <p>&copy; 2024 Green Café. Tous droits réservés.</p>
+    <div class="contact-info">
+        <a href="https://maps.app.goo.gl/U11eEKKmDSYNfXma7" id="mapLink"> <strong>Adresse :</strong> Résidence Said, Avenue Hedi Nouira à côté de Orange Cité Ennasr, Ariana, Tunisia</a>
+        <p><strong>Mobile :</strong> 29 251 609</p>
+    </div>
+
+        <!-- Lien vers les icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <div class="social-icons">
+        <a href="https://www.facebook.com/p/Green-caf%C3%A9-Resto-61550938831562/?locale=fr_FR" class="icon facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <!-- Lien vers le compte Instagram -->
+        <a href="https://www.instagram.com/green.caferesto/" class="icon instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    </footer>
+
+
+    <!-- jQuery et Slick Carousel -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('.slider').slick({
+                dots: true,
+                infinite: true,
+                speed: 500,
+                slidesToShow: 1,
+                autoplay: true,
+                autoplaySpeed: 3000,
+                arrows: true
+            });
+        });
+        var audio = document.querySelector('audio');
+</script>
+</body>
+</html>

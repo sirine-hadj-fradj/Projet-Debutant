@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez Green Café, un café écoresponsable avec une ambiance chaleureuse et des produits bio.">
+    <title>Green Café - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png.jpg" alt="Logo Green Café" style="height: 60px;">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="acceuil.html"> Acceuil </a></li>
+                <li><a href="evenement.html"> Evénément</a></li>
+                <li><a href="#form-section" class="btn-reserver">Réserver</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Hero -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <h2>Bienvenue chez Green Café</h2>
+                <p>Green Café Resto vous accueille dans une ambiance chaleureuse avec des saveurs authentiques</p>
+            </div>
+        </section>
+
+<section id="form-section" class="#Réserver">
+    <form onsubmit="return validateForm(event)">
+    <h2>Formulaire de réservation - Green Café</h2>
+    <label for="date">Date de réservation :</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="heure">Heure de réservation :</label>
+    <input type="time" id="heure" name="heure" required>
+
+    <label for="guests">Nombre de personnes :</label>
+    <input type="number" id="guests" name="guests" required>
+
+    <input type="hidden" name="date" required>
+        <input type="hidden" name="heure" required >
+        <input type="hidden" name="guests" required>
+
+        <label for="id">CIN :</label>
+        <input type="text" id="id" name="id" required><br><br>
+
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="phone">Téléphone :</label>
+        <input type="text" id="phone" name="phone" required><br><br>
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <input type="submit" name="confirm" value="Confirmer la réservation">
+    </form>
+   <!-- Message dynamique -->
+   <div id="dynamic-message" style="display:none; color: green; margin-top: 20px;">Bienvenue chez nous !</div>
+
+</section>
+    </main>
+    <footer id="contact">
+        <p>&copy; 2024 Green Café. Tous droits réservés.</p>
+        <div class="contact-info">
+            <a href="https://maps.app.goo.gl/U11eEKKmDSYNfXma7" id="mapLink"> <strong>Adresse :</strong> Résidence Said, Avenue Hedi Nouira à côté de Orange Cité Ennasr, Ariana, Tunisia</a>
+            <p><strong>Mobile :</strong> 29 251 609</p>
+        </div>
+        <!-- Lien vers les icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <div class="social-icons">
+        <a href="https://www.facebook.com/p/Green-caf%C3%A9-Resto-61550938831562/?locale=fr_FR" class="icon facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <!-- Lien vers le compte Instagram -->
+        <a href="https://www.instagram.com/green.caferesto/" class="icon instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    </footer>
+</body>
+</html>
+<script>
+
+function showMessage() {
+    const message = document.getElementById('dynamic-message');
+    message.style.display = 'block'; // Affiche le message "Bienvenue chez nous"
+    
+    // Cache le message après 3 secondes
+    setTimeout(() => {
+        message.style.display = 'none';
+    }, 3000);
+}
+
+function validateForm(event) {
+    event.preventDefault(); // Empêche l'envoi du formulaire pour le test
+
+    // Validation de la date : ne pas accepter une date passée
+    const dateInput = document.getElementById('date');
+    const selectedDate = new Date(dateInput.value);
+    const currentDate = new Date();
+    if (selectedDate < currentDate) {
+        alert("La date ne peut pas être antérieure à aujourd'hui.");
+        return false;
+    }
+
+    // Validation de l'heure : ne pas accepter une heure passée ou après 23:59
+    const heureInput = document.getElementById('heure');
+    const selectedHour = heureInput.value;
+    const currentTime = new Date();
+    const selectedTime = new Date(currentDate.setHours(selectedHour.split(":")[0], selectedHour.split(":")[1], 0, 0));
+
+    if (selectedTime < currentTime) {
+        alert("L'heure de réservation ne peut pas être dans le passé.");
+        return false;
+    }
+
+    // Validation CIN : doit être un numéro à 8 chiffres
+    const cinInput = document.getElementById('id');
+    const cinValue = cinInput.value;
+    const cinRegex = /^\d{8}$/;
+    if (!cinRegex.test(cinValue)) {
+        alert("Le CIN doit comporter exactement 8 chiffres.");
+        return false;
+    }
+
+    // Validation téléphone : doit être composé uniquement de chiffres et avoir une longueur standard (par exemple 8 chiffres)
+    const phoneInput = document.getElementById('phone');
+    const phoneValue = phoneInput.value;
+    const phoneRegex = /^\d{8}$/; // Validation d'un téléphone à 8 chiffres
+    if (!phoneRegex.test(phoneValue)) {
+        alert("Le numéro de téléphone doit être composé de 8 chiffres.");
+        return false;
+    }
+
+    // Validation de l'email : doit être sous la forme xxxx@gmail.com
+    const emailInput = document.getElementById('email');
+    const emailValue = emailInput.value;
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+    if (!emailRegex.test(emailValue)) {
+        alert("L'email doit être sous la forme xxxx@gmail.com.");
+        return false;
+    }
+
+    // Si toutes les validations passent, afficher le message dynamique
+    showMessage();
+
+    return true; 
+}
+</script>

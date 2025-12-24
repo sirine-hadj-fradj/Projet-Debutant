@@ -1,0 +1,114 @@
+.celebration-message {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.celebration-message h1 {
+    font-size: 2.5rem;
+    color: #333;
+    text-align: center;
+}
+
+.highlight {
+    color: #ff8c00; /* Couleur orange lumineuse */
+    font-weight: bold;
+    animation: glowing 1.5s infinite alternate;
+}
+
+/* Animation lumineuse */
+@keyframes glowing {
+    0% {
+        text-shadow: 0 0 5px #f4b86f, 0 0 10px #7dc5e9, 0 0 15px #967d5e, 0 0 20px #3adcc7, 0 0 25px #26af36;
+    }
+    100% {
+        text-shadow: 0 0 10px #e9a95b, 0 0 20px #c09867, 0 0 30px #eab87a, 0 0 40px #39c488, 0 0 50px #14b82a;
+    }
+}
+
+
+/* partie de fete*/
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo img {
+    width: 100%;            /* L'image occupe toute la largeur du conteneur */
+    max-width: 400px;       /* Limite la largeur maximale à 300px */
+    max-height: 200px;      /* Limite la hauteur maximale à 200px */
+    display: block;         /* Enlève les espaces blancs en bas de l'image */
+    object-fit: cover;      /* Assure que l'image couvre complètement l'espace sans être déformée */
+    transition: transform 0.5s ease, opacity 0.5s ease; 
+}
+.photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+.photo:hover img {
+    transform: scale(1.1) rotate(5deg); /* Effet de zoom + rotation */
+    opacity: 0.8;
+}
+
+/* Effet d'animation initiale */
+.photo:nth-child(odd) {
+    animation: fadeInLeft 1s ease-out;
+}
+
+.photo:nth-child(even) {
+    animation: fadeInRight 1s ease-out;
+}
+
+/* Animation de fadeInLeft et fadeInRight */
+@keyframes fadeInLeft {
+    0% {
+        transform: translateX(-50px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInRight {
+    0% {
+        transform: translateX(50px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
